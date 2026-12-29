@@ -1,0 +1,26 @@
+# Repot är publikt. Installerare och uppdateringsmetadata publiceras som
+# release-tillgångar av CI i rivr-io/rivr-desktop och checkas aldrig in här.
+
+# Installerare och paket
+*.exe
+*.msi
+*.msix
+*.dmg
+*.pkg
+*.AppImage
+*.deb
+*.rpm
+*.zip
+*.7z
+*.nupkg
+*.blockmap
+
+# Editorer och OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Lokala filer som aldrig ska upp
+.env
+.env.*
